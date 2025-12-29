@@ -1,6 +1,6 @@
 
 # INSTALAR PHP 5.6 SOBRE DEBIAN 12
-
+````
 apt update
 apt upgrade
 apt install openssh-server -y
@@ -16,17 +16,21 @@ apt install apt-transport-https -y
 apt install lsb-release -y
 apt install ca-certificates -y
 apt install wget -y
+````
 
 # DESCARGAR REPOSITORIOS PARA PHP5.6
+````
 wget -O /etc/apt/trusted.gpg.d/php.gpg https://packages.sury.org/php/apt.gpg
 clear
 nano /etc/apt/sources.list.d/php.list
 En el archivo pegar:
 deb https://packages.sury.org/php/ bookworm main
 Guardar con ctrl + o 
-Salir con crtl + x 
+Salir con crtl + x
+````
 
 # ACTUALIZAR E INSTALAR PHP 5.6 Y OTRAS DEPENDENCIAS
+````
 apt update
 apt install -y php5.6
 apt install php5.6-curl -y
@@ -50,5 +54,6 @@ a2enmod ssl
 a2enmod php5.6
 a2ensite default-ssl
 systemctl reload apache2
+````
 
 
